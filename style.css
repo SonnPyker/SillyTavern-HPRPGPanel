@@ -1,0 +1,215 @@
+/**
+ * Harry Potter RPG Panel Styles
+ * @author Harry Potter World
+ * @version 1.0.0
+ */
+
+/* Main Panel Container */
+#hp-rpg-panel {
+    position: fixed;
+    right: 15px;
+    top: 100px;
+    width: 220px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    border: 2px solid #c9a227;
+    border-radius: 12px;
+    padding: 0;
+    z-index: 9999;
+    font-family: 'Cinzel', 'Georgia', serif;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+#hp-rpg-panel.minimized {
+    width: 50px;
+    height: 50px;
+}
+
+#hp-rpg-panel.minimized .hp-panel-content,
+#hp-rpg-panel.minimized .hp-panel-actions {
+    display: none;
+}
+
+/* Header */
+.hp-panel-header {
+    background: linear-gradient(90deg, #c9a227 0%, #a08020 50%, #c9a227 100%);
+    color: #1a1a2e;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: grab;
+    user-select: none;
+}
+
+.hp-panel-title {
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.hp-panel-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.hp-panel-btn {
+    background: none;
+    border: none;
+    color: #1a1a2e;
+    cursor: pointer;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.hp-panel-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Content */
+.hp-panel-content {
+    padding: 12px;
+    color: #e0e0e0;
+}
+
+/* House Badge */
+.hp-house-badge {
+    text-align: center;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.hp-house-badge.gryffindor { background: linear-gradient(135deg, #740001 0%, #ae0001 100%); color: #ffc500; }
+.hp-house-badge.slytherin { background: linear-gradient(135deg, #1a472a 0%, #2a623d 100%); color: #aaaaaa; }
+.hp-house-badge.ravenclaw { background: linear-gradient(135deg, #0e1a40 0%, #222f5b 100%); color: #946b2d; }
+.hp-house-badge.hufflepuff { background: linear-gradient(135deg, #ecb939 0%, #f0c75e 100%); color: #372e29; }
+
+/* Stats */
+.hp-stat-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.hp-stat-icon {
+    width: 24px;
+    text-align: center;
+    margin-right: 8px;
+}
+
+.hp-stat-label {
+    flex: 1;
+    color: #aaa;
+}
+
+.hp-stat-value {
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Progress Bars */
+.hp-progress-container {
+    margin-bottom: 10px;
+}
+
+.hp-progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 4px;
+    color: #ccc;
+}
+
+.hp-progress-bar {
+    height: 8px;
+    background: #333;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.hp-progress-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.hp-progress-fill.health {
+    background: linear-gradient(90deg, #dc3545 0%, #ff6b6b 100%);
+}
+
+.hp-progress-fill.magic {
+    background: linear-gradient(90deg, #6f42c1 0%, #a855f7 100%);
+}
+
+/* Location */
+.hp-location {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 8px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.hp-location-icon {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.hp-location-name {
+    font-size: 12px;
+    color: #c9a227;
+}
+
+/* Actions Grid */
+.hp-panel-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    padding: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    border-top: 1px solid #c9a227;
+}
+
+.hp-action-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 8px 4px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.hp-action-btn:hover {
+    background: rgba(201, 162, 39, 0.3);
+    border-color: #c9a227;
+    transform: scale(1.05);
+}
+
+.hp-action-btn span:last-child {
+    font-size: 9px;
+    color: #aaa;
+}
+
+/* Toggle Button Hover */
+#hp-panel-toggle:hover {
+    background: #2a2a4e;
+    border-color: #e0c040;
+}
+

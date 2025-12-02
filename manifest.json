@@ -1,0 +1,15 @@
+{
+    "display_name": "Harry Potter RPG Panel",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "dependencies": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Harry Potter World",
+    "version": "1.0.0",
+    "homePage": "https://github.com/YourUsername/SillyTavern-HPRPGPanel",
+    "auto_update": true,
+    "minimum_client_version": "1.12.0"
+}
+
